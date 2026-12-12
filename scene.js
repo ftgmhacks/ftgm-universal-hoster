@@ -509,8 +509,13 @@
       }
     }
 
+    let failed = 0;
     function frame(now) {
       requestAnimationFrame(frame);
+      if (failed > 30) return;
+      try { tick(now); } catch (e) { failed++; if (failed === 1 && window.console) console.warn('[scene]', e); }
+    }
+    function tick(now) {
       const dt = Math.min(0.05, (now - last) / 1000);
       last = now;
       time += dt;
