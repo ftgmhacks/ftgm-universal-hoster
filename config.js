@@ -160,8 +160,8 @@ window.CONFIG = {
       card1: 'Main Apko Happy Rakhny Ka Promise Krta Hon',
       card2: 'Thank You Sooo Much For Accepting All My Wishes 🤌🏻🫠👀💗',
       footerBefore: 'This Website Is Developed By',
-      footerName: 'Ali',                         // bold dikhta hai
-      footerAfter: 'For Her Birthday Girl',
+      footerName: 'FTGM',                         // bold dikhta hai
+      footerAfter: 'Form Ali To Her Birthday Girl',
       scrollHint: 'Scroll Down'                  // 5 sec scroll na karein to dikhta hai
     }
   }
