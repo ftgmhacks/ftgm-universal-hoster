@@ -1,5 +1,5 @@
 /* =========================================================
-   Birthday Website — Iram Shehzadi
+   Birthday Website — Ayesha
    Theme: midnight plum · rose · champagne gold
    Titles: Boldonse   |   Everything else: Fredoka
    (Tailwind handles utilities; this file holds the effects.)
@@ -543,3 +543,8 @@ body[data-clean="1"] .aurora, body[data-clean="1"] .vignette, body[data-clean="1
 .cute-sm.fx3 .cl { filter: drop-shadow(0 1px 0 #c13b7a) drop-shadow(0 2px 0 #a52f68) drop-shadow(0 3px 0 #8a2556) drop-shadow(0 6px 5px rgba(110, 20, 70, .3)); }
 .cute-sm .cl.em { text-shadow: none; filter: none; }
 .orb .gif { width: 100%; }
+
+/* safety net if a screen ever fails to render */
+.crash { position: fixed; inset: 0; z-index: 50; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 24px; text-align: center; color: #fff; }
+.crash small { opacity: .6; max-width: 90vw; word-break: break-word; }
+.crash button { padding: .8rem 1.6rem; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .5); background: rgba(255, 92, 147, .5); color: #fff; font-weight: 600; }

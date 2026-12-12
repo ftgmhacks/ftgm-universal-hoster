@@ -1,4 +1,4 @@
-# Birthday Website — Iram Shehzadi
+# Birthday Website — Ayesha
 
 React + Tailwind CSS + Font Awesome + Three.js (sab CDN se, **no build step, no npm**).
 Titles: **Boldonse** · baaki text: **Fredoka**
@@ -7,7 +7,7 @@ Titles: **Boldonse** · baaki text: **Fredoka**
 
 ```
 index.html   – page + CDN libraries
-config.js    – ⭐ SAB TEXT / TITLES / GIF LINKS / PASSWORD / WHATSAPP / MUSIC YAHAN SE BADLEIN
+config.js    – ⭐ SAB TEXT / TITLES / GIF LINKS / PASSWORD / MUSIC YAHAN SE BADLEIN
 style.css    – effects & animations
 app.js       – React app (saari screens)
 scene.js     – Three.js 3D (hearts, butterflies, balloons, bubbles, particle heart + "I Love U")
@@ -40,7 +40,7 @@ Agar `media/` mein koi photo na ho to Memories screen khud skip ho jati hai.
 
 Sirf **`config.js`** kholein, baaki files ko chhedne ki zaroorat nahi:
 
-- `settings` → WhatsApp link, password (0725), music file ka naam + volume, max photos, emoji on/off, intro wali date
+- `settings` → password (0725), music file ka naam + volume, max photos, emoji on/off, intro wali date
 - `gifs` → saare GIF links
 - `text` → har screen ka title, button, hint, letter ke paragraphs, 3 gifts ke captions, lock ke messages, ending ke cards aur footer
 
@@ -51,3 +51,9 @@ Kisi screen ko seedha dekhna ho → `index.html#cake`, `#env`, `#kiss`, `#open`,
 - Browser sound sirf pehle tap ke baad allow karta hai — isi liye pehli black screen par "Tap To Start" hai (gana bhi wahin se shuru hota hai).
 - `love` aur `end` screens light / pink / bubble theme mein hain; baaki dark cinematic.
 - Internet chahiye (libraries + fonts + GIFs CDN/links se load hoti hain).
+
+## Agar website black screen dikhaye
+
+- Sab files (index.html, **config.js**, app.js, scene.js, fx.js, sound.js, style.css) **root folder** mein upload honi chahiye.
+- Ab agar koi file load na ho ya error aaye to screen ke neeche laal box mein error likha aata hai — wahi mujhe bhej dein.
+- `config.js` mein text `''` ke andar likhein; agar text ke andar `'` aaye to usse `\'` likhein (jaise `Ali\'s`), warna file toot jati hai.
